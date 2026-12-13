@@ -19,6 +19,19 @@
     </itunes:category>
     <atom:link href="https://gilrodrigues-creator.github.io/updates-anestesia/feed.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>2026-12-13 — Intubação difícil imprevista: as guidelines DAS 2025</title>
+      <description>Via aérea · revisão de guideline
+
+Resumo do episódio (apresentação): https://drive.google.com/file/d/1rD8ft5kK4LAqUAiblaQ9N9fK1Vki4_9K/view
+
+Guião e referências: https://docs.google.com/document/d/1pEN91nKpSxGRsCPAGbSOl5XgQdATFIJyg9cCvYVC7s0/edit</description>
+      <guid isPermaLink="false">ep-2026-12-13</guid>
+      <pubDate>Sun, 13 Dec 2026 06:10:03 +0000</pubDate>
+      <enclosure url="https://github.com/gilrodrigues-creator/updates-anestesia/releases/download/ep-2026-12-13/updates-anestesia-2026-12-13.mp3" length="8576972" type="audio/mpeg" />
+      <itunes:duration>714</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>2026-12-12 — Indução no doente com mais de 80 anos: propofol, remimazolam ou etomidato?</title>
       <description>Anestesia geral · Geriatria e farmacologia · estudo novo (Anaesthesia, dezembro 2026)
 

@@ -19,6 +19,15 @@
     </itunes:category>
     <atom:link href="https://gilrodrigues-creator.github.io/updates-anestesia/noticias.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>2026-12-13 — Notícias</title>
+      <description>Corpos encontrados na Galiza · Explosão na Sérvia · Habitação na rua · Zalazar faz hat-trick em Barcelos · Final da Next Gen: Landaluce contra Blanch</description>
+      <guid isPermaLink="false">news-2026-12-13</guid>
+      <pubDate>Sun, 13 Dec 2026 06:10:36 +0000</pubDate>
+      <enclosure url="https://github.com/gilrodrigues-creator/updates-anestesia/releases/download/news-2026-12-13/noticias-2026-12-13.mp3" length="5375852" type="audio/mpeg" />
+      <itunes:duration>447</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>2026-12-12 — Notícias</title>
       <description>Trégua de festas na Ucrânia · Estados Unidos evitam paralisação · Reforma do ensino aprovada · Sporting joga em Barcelos · Next Gen: meias-finais hoje</description>
       <guid isPermaLink="false">news-2026-12-12</guid>
