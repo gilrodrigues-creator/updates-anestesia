@@ -19,6 +19,19 @@
     </itunes:category>
     <atom:link href="https://gilrodrigues-creator.github.io/updates-anestesia/feed.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>2026-12-15 — PEEP individualizada na laparoscopia: o ensaio da BJA com tomografia de impedância elétrica</title>
+      <description>Anestesia geral · estudo novo e revisão da evidência
+
+Resumo do episódio (apresentação): https://drive.google.com/file/d/1EhwVPeEaHPmg3cOw0-s8f3NEBkRkmQyl/view
+
+Guião e referências: https://docs.google.com/document/d/1zs0fdeYO4LIh8h8YC8ZEAua7_3-bUxllLsz8Iha3S0o/edit</description>
+      <guid isPermaLink="false">ep-2026-12-15</guid>
+      <pubDate>Tue, 15 Dec 2026 06:09:26 +0000</pubDate>
+      <enclosure url="https://github.com/gilrodrigues-creator/updates-anestesia/releases/download/ep-2026-12-15/updates-anestesia-2026-12-15.mp3" length="10241900" type="audio/mpeg" />
+      <itunes:duration>853</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>On demand — Avaliação pré-operatória em 2027: o novo Practice Advisory da ASA sobre glicemia, anemia, nutrição e fragilidade</title>
       <description>Avaliação pré-operatória · practice advisory da ASA · On demand
 

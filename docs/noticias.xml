@@ -19,6 +19,15 @@
     </itunes:category>
     <atom:link href="https://gilrodrigues-creator.github.io/updates-anestesia/noticias.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>2026-12-15 — Notícias</title>
+      <description>Sismo na China: 62 mortos · Primeiro dia do G20 · Pensões sobem até 3,4% · Palhinha dá vitória ao Benfica · Wildcards do Open da Austrália</description>
+      <guid isPermaLink="false">news-2026-12-15</guid>
+      <pubDate>Tue, 15 Dec 2026 06:09:37 +0000</pubDate>
+      <enclosure url="https://github.com/gilrodrigues-creator/updates-anestesia/releases/download/news-2026-12-15/noticias-2026-12-15.mp3" length="4903820" type="audio/mpeg" />
+      <itunes:duration>408</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>2026-12-14 — Notícias</title>
       <description>Sismo na China · Seguro em Bucareste · Greves na easyJet e Ryanair · Porto vence Estrela no fim · Landaluce campeão Next Gen</description>
       <guid isPermaLink="false">news-2026-12-14</guid>
