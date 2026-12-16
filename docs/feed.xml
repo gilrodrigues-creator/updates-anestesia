@@ -19,6 +19,19 @@
     </itunes:category>
     <atom:link href="https://gilrodrigues-creator.github.io/updates-anestesia/feed.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>2026-12-16 — Náuseas e vómitos pós-operatórios: as quintas guidelines de consenso</title>
+      <description>NVPO · revisão apoiada numa guideline recente
+
+Resumo do episódio (apresentação): https://drive.google.com/file/d/11gkKBwQkdSeZOyUvkrvK2Yn7PbfgosQR/view
+
+Guião e referências: https://docs.google.com/document/d/1oE0K5jIeD6Eu8Rx-LUqzRyCS_PV8nGrigmyP_FWxeoI/edit</description>
+      <guid isPermaLink="false">ep-2026-12-16</guid>
+      <pubDate>Wed, 16 Dec 2026 05:30:39 +0000</pubDate>
+      <enclosure url="https://github.com/gilrodrigues-creator/updates-anestesia/releases/download/ep-2026-12-16/updates-anestesia-2026-12-16.mp3" length="10960172" type="audio/mpeg" />
+      <itunes:duration>913</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>2026-12-15 — PEEP individualizada na laparoscopia: o ensaio da BJA com tomografia de impedância elétrica</title>
       <description>Anestesia geral · estudo novo e revisão da evidência
 
