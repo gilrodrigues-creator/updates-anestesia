@@ -19,6 +19,19 @@
     </itunes:category>
     <atom:link href="https://gilrodrigues-creator.github.io/updates-anestesia/feed.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>2026-12-17 — Agonistas do GLP-1 e o estômago cheio: de suspender a estratificar</title>
+      <description>Anestesia geral e via aérea · revisão de tema controverso
+
+Resumo do episódio (apresentação): https://drive.google.com/file/d/1UB58Thm17okq83-HkCYjyfejFf51WFgL/view
+
+Guião e referências: https://docs.google.com/document/d/1ZS3ULs22q4HvB03yrXzFJ7iFxYo8ofFzQXb0iAjWGHc/edit</description>
+      <guid isPermaLink="false">ep-2026-12-17</guid>
+      <pubDate>Thu, 17 Dec 2026 05:32:25 +0000</pubDate>
+      <enclosure url="https://github.com/gilrodrigues-creator/updates-anestesia/releases/download/ep-2026-12-17/updates-anestesia-2026-12-17.mp3" length="10350188" type="audio/mpeg" />
+      <itunes:duration>862</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>2026-12-16 — Náuseas e vómitos pós-operatórios: as quintas guidelines de consenso</title>
       <description>NVPO · revisão apoiada numa guideline recente
 

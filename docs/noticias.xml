@@ -19,6 +19,15 @@
     </itunes:category>
     <atom:link href="https://gilrodrigues-creator.github.io/updates-anestesia/noticias.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>2026-12-17 — Notícias</title>
+      <description>Sporting goleia Atlético 7-1 · Benfica e FC Porto jogam hoje na Taça · UE abre todas as negociações com a Ucrânia · Guterres responde às críticas · Chuva de volta</description>
+      <guid isPermaLink="false">news-2026-12-17</guid>
+      <pubDate>Thu, 17 Dec 2026 05:32:35 +0000</pubDate>
+      <enclosure url="https://github.com/gilrodrigues-creator/updates-anestesia/releases/download/news-2026-12-17/noticias-2026-12-17.mp3" length="4904396" type="audio/mpeg" />
+      <itunes:duration>408</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>2026-12-16 — Notícias</title>
       <description>Orçamento já está em Belém · Zeinal Bava depõe na Operação Marquês · G20 termina com jantar Trump–Xi · Sporting abre a Taça esta noite · Landaluce campeão Next Gen</description>
       <guid isPermaLink="false">news-2026-12-16</guid>
