@@ -19,6 +19,15 @@
     </itunes:category>
     <atom:link href="https://gilrodrigues-creator.github.io/updates-anestesia/noticias.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>2026-12-18 — Notícias</title>
+      <description>BCE sobe juros para 2,75% · Aviso vermelho com a depressão Diane · Benfica e FC Porto nos quartos da Taça · Jódar é a Revelação do Ano</description>
+      <guid isPermaLink="false">news-2026-12-18</guid>
+      <pubDate>Fri, 18 Dec 2026 06:03:48 +0000</pubDate>
+      <enclosure url="https://github.com/gilrodrigues-creator/updates-anestesia/releases/download/news-2026-12-18/noticias-2026-12-18.mp3" length="4920524" type="audio/mpeg" />
+      <itunes:duration>409</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>2026-12-17 — Notícias</title>
       <description>Sporting goleia Atlético 7-1 · Benfica e FC Porto jogam hoje na Taça · UE abre todas as negociações com a Ucrânia · Guterres responde às críticas · Chuva de volta</description>
       <guid isPermaLink="false">news-2026-12-17</guid>
