@@ -19,6 +19,19 @@
     </itunes:category>
     <atom:link href="https://gilrodrigues-creator.github.io/updates-anestesia/feed.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>2026-12-19 — Jejum pré-operatório em pediatria: da regra das duas horas ao sip til send</title>
+      <description>Pediatria · revisão de tema (a propósito da nova revisão do BJA Education, dezembro de 2026)
+
+Resumo do episódio (apresentação): https://drive.google.com/file/d/1cWjCBSoRmEDava7K1uqBzfkIhyJ1O8Xq/view
+
+Guião e referências: https://docs.google.com/document/d/1EmeBxrjz2R9Qq625Z-3w7YnrE5WkRv4YOQAzSsQ9VGA/edit</description>
+      <guid isPermaLink="false">ep-2026-12-19</guid>
+      <pubDate>Sat, 19 Dec 2026 05:58:08 +0000</pubDate>
+      <enclosure url="https://github.com/gilrodrigues-creator/updates-anestesia/releases/download/ep-2026-12-19/updates-anestesia-2026-12-19.mp3" length="8339660" type="audio/mpeg" />
+      <itunes:duration>694</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>2026-12-18 — Cefaleia pós-punção da dura-máter: guidelines e o debate sobre o volume do blood patch</title>
       <description>Obstetrícia e anestesia locorregional · revisão de tema clássico (com estudo novo de 2026)
 
