@@ -19,6 +19,15 @@
     </itunes:category>
     <atom:link href="https://gilrodrigues-creator.github.io/updates-anestesia/noticias.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>2026-12-20 — Notícias</title>
+      <description>Diane: aviso vermelho até às três da tarde · Raimundo pede veto do Orçamento · Lampedusa sobe para 19 mortos · Gil Vicente ganha ao cair do pano</description>
+      <guid isPermaLink="false">news-2026-12-20</guid>
+      <pubDate>Sun, 20 Dec 2026 05:57:52 +0000</pubDate>
+      <enclosure url="https://github.com/gilrodrigues-creator/updates-anestesia/releases/download/news-2026-12-20/noticias-2026-12-20.mp3" length="5683436" type="audio/mpeg" />
+      <itunes:duration>473</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>2026-12-19 — Notícias</title>
       <description>Diane traz aviso vermelho a toda a costa · Ventura operado de urgência · Acordo acaba com greve nas prisões · Zverev fecha o ano como número um</description>
       <guid isPermaLink="false">news-2026-12-19</guid>
