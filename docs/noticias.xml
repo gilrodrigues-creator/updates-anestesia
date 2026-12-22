@@ -19,6 +19,15 @@
     </itunes:category>
     <atom:link href="https://gilrodrigues-creator.github.io/updates-anestesia/noticias.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>2026-12-22 — Notícias</title>
+      <description>FC Porto vence em Famalicão por 4-3 · Benfica goleia em Vila do Conde · Ciberataque na Caixa · Prazo do Orçamento termina amanhã · Medvedev quer um ténis à Fórmula 1</description>
+      <guid isPermaLink="false">news-2026-12-22</guid>
+      <pubDate>Tue, 22 Dec 2026 06:11:51 +0000</pubDate>
+      <enclosure url="https://github.com/gilrodrigues-creator/updates-anestesia/releases/download/news-2026-12-22/noticias-2026-12-22.mp3" length="5207948" type="audio/mpeg" />
+      <itunes:duration>433</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>2026-12-21 — Notícias</title>
       <description>Partidos pedem explicações sobre jornalista detido · Semana decisiva para o Orçamento · Ponte da Crimeia atacada · Benfica e FC Porto jogam hoje</description>
       <guid isPermaLink="false">news-2026-12-21</guid>
