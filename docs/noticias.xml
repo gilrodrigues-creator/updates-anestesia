@@ -19,6 +19,15 @@
     </itunes:category>
     <atom:link href="https://gilrodrigues-creator.github.io/updates-anestesia/noticias.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>2026-12-23 — Notícias</title>
+      <description>Seguro decide hoje sobre o Orçamento · Morreu Clint Eastwood · Ataque a Kiev antes das tréguas de Natal · Sporting e Braga vencem · Six Kings Slam arranca domingo</description>
+      <guid isPermaLink="false">news-2026-12-23</guid>
+      <pubDate>Wed, 23 Dec 2026 06:11:54 +0000</pubDate>
+      <enclosure url="https://github.com/gilrodrigues-creator/updates-anestesia/releases/download/news-2026-12-23/noticias-2026-12-23.mp3" length="5059628" type="audio/mpeg" />
+      <itunes:duration>421</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>2026-12-22 — Notícias</title>
       <description>FC Porto vence em Famalicão por 4-3 · Benfica goleia em Vila do Conde · Ciberataque na Caixa · Prazo do Orçamento termina amanhã · Medvedev quer um ténis à Fórmula 1</description>
       <guid isPermaLink="false">news-2026-12-22</guid>
