@@ -19,6 +19,19 @@
     </itunes:category>
     <atom:link href="https://gilrodrigues-creator.github.io/updates-anestesia/feed.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>2026-12-24 — Bólus de cristaloide antes da indução: previne a hipotensão? O ensaio da Anesthesiology</title>
+      <description>Anestesia geral · estudo novo
+
+Resumo do episódio (apresentação): https://drive.google.com/file/d/1eTBcxqNl_IMsy6NfoT_Tx-DlUCo5xoo4/view
+
+Guião e referências: https://docs.google.com/document/d/1SJ_Ro8eretMvVx8EZ5lXc1C1lA87Urnkb76EdcQ3JEQ/edit</description>
+      <guid isPermaLink="false">ep-2026-12-24</guid>
+      <pubDate>Thu, 24 Dec 2026 05:29:55 +0000</pubDate>
+      <enclosure url="https://github.com/gilrodrigues-creator/updates-anestesia/releases/download/ep-2026-12-24/updates-anestesia-2026-12-24.mp3" length="10431692" type="audio/mpeg" />
+      <itunes:duration>869</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>2026-12-23 — Anestesia sem opioides: o que diz a evidência em 2026</title>
       <description>Anestesia geral · revisão de tema controverso
 

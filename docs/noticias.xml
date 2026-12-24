@@ -19,6 +19,15 @@
     </itunes:category>
     <atom:link href="https://gilrodrigues-creator.github.io/updates-anestesia/noticias.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>2026-12-24 — Notícias</title>
+      <description>Seguro promulga o Orçamento e envia três normas ao Constitucional · Trégua de Natal em vigor na Ucrânia · Urgências fechadas no Natal · Veríssimo apita o dérbi · Jaime Faria rendido a Alcaraz</description>
+      <guid isPermaLink="false">news-2026-12-24</guid>
+      <pubDate>Thu, 24 Dec 2026 05:30:06 +0000</pubDate>
+      <enclosure url="https://github.com/gilrodrigues-creator/updates-anestesia/releases/download/news-2026-12-24/noticias-2026-12-24.mp3" length="5109452" type="audio/mpeg" />
+      <itunes:duration>425</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>2026-12-23 — Notícias</title>
       <description>Seguro decide hoje sobre o Orçamento · Morreu Clint Eastwood · Ataque a Kiev antes das tréguas de Natal · Sporting e Braga vencem · Six Kings Slam arranca domingo</description>
       <guid isPermaLink="false">news-2026-12-23</guid>
