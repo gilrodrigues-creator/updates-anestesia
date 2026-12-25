@@ -19,6 +19,19 @@
     </itunes:category>
     <atom:link href="https://gilrodrigues-creator.github.io/updates-anestesia/feed.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>2026-12-25 — Toxicidade sistémica dos anestésicos locais: reconhecer, prevenir e tratar</title>
+      <description>Anestesia locorregional · revisão de tema clássico
+
+Resumo do episódio (apresentação): https://drive.google.com/file/d/1JMF174m9EwUgtkrQ3ayNAvpI_LUpCI2D/view
+
+Guião e referências: https://docs.google.com/document/d/1k0zOZfcQZoN6xUNcAArK6OMW13PqBfyx4nSDQ_F5I2o/edit</description>
+      <guid isPermaLink="false">ep-2026-12-25</guid>
+      <pubDate>Fri, 25 Dec 2026 06:15:38 +0000</pubDate>
+      <enclosure url="https://github.com/gilrodrigues-creator/updates-anestesia/releases/download/ep-2026-12-25/updates-anestesia-2026-12-25.mp3" length="12693356" type="audio/mpeg" />
+      <itunes:duration>1057</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>2026-12-24 — Bólus de cristaloide antes da indução: previne a hipotensão? O ensaio da Anesthesiology</title>
       <description>Anestesia geral · estudo novo
 
