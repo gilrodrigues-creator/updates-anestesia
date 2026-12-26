@@ -19,6 +19,19 @@
     </itunes:category>
     <atom:link href="https://gilrodrigues-creator.github.io/updates-anestesia/feed.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>2026-12-26 — Sugammadex ou neostigmina? O ensaio SNaPP e a nova meta-análise de mortalidade</title>
+      <description>Anestesia geral · farmacologia · revisão de evidência recente
+
+Resumo do episódio (apresentação): https://drive.google.com/file/d/1oN6KhMLXEf45LUI4a2ZtKg91lRkVQa07/view
+
+Guião e referências: https://docs.google.com/document/d/1Vsx869vm_8D00NVxnU4qO_IdGTbbFpCbUlKnoj8_Sn0/edit</description>
+      <guid isPermaLink="false">ep-2026-12-26</guid>
+      <pubDate>Sat, 26 Dec 2026 06:03:26 +0000</pubDate>
+      <enclosure url="https://github.com/gilrodrigues-creator/updates-anestesia/releases/download/ep-2026-12-26/updates-anestesia-2026-12-26.mp3" length="7916588" type="audio/mpeg" />
+      <itunes:duration>659</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>2026-12-25 — Toxicidade sistémica dos anestésicos locais: reconhecer, prevenir e tratar</title>
       <description>Anestesia locorregional · revisão de tema clássico
 

@@ -19,6 +19,15 @@
     </itunes:category>
     <atom:link href="https://gilrodrigues-creator.github.io/updates-anestesia/noticias.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>2026-12-26 — Notícias</title>
+      <description>Fim da trégua de Natal e mísseis sobre Kiev · Finlândia aponta míssil russo · Reações à mensagem de Montenegro · Combustíveis sobem segunda · Arranca a jornada do dérbi · Six Kings Slam começa amanhã</description>
+      <guid isPermaLink="false">news-2026-12-26</guid>
+      <pubDate>Sat, 26 Dec 2026 06:04:07 +0000</pubDate>
+      <enclosure url="https://github.com/gilrodrigues-creator/updates-anestesia/releases/download/news-2026-12-26/noticias-2026-12-26.mp3" length="5958476" type="audio/mpeg" />
+      <itunes:duration>496</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>2026-12-25 — Notícias</title>
       <description>Último dia da trégua de Natal na Ucrânia · Seguro deseja um país mais unido · Alegado ataque informático à Fidelidade · Sporting na máxima força para o dérbi · Six Kings Slam sem Sinner</description>
       <guid isPermaLink="false">news-2026-12-25</guid>
