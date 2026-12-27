@@ -19,6 +19,19 @@
     </itunes:category>
     <atom:link href="https://gilrodrigues-creator.github.io/updates-anestesia/feed.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>2026-12-27 — Delírio do despertar em pediatria: prevenir, reconhecer e tratar</title>
+      <description>Pediatria · revisão de tema clássico, à luz da guideline alemã DGAI/DGKJ de 2026
+
+Resumo do episódio (apresentação): https://drive.google.com/file/d/150uNe5KeLAc6iXd9gh7ggX7xjRPvdISN/view
+
+Guião e referências: https://docs.google.com/document/d/1SVLzRCPASc7fTt2vzI2H9oIb75f9xeBfHZ7kN0mtdqg/edit</description>
+      <guid isPermaLink="false">ep-2026-12-27</guid>
+      <pubDate>Sun, 27 Dec 2026 05:53:08 +0000</pubDate>
+      <enclosure url="https://github.com/gilrodrigues-creator/updates-anestesia/releases/download/ep-2026-12-27/updates-anestesia-2026-12-27.mp3" length="7945388" type="audio/mpeg" />
+      <itunes:duration>662</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>2026-12-26 — Sugammadex ou neostigmina? O ensaio SNaPP e a nova meta-análise de mortalidade</title>
       <description>Anestesia geral · farmacologia · revisão de evidência recente
 

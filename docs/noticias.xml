@@ -19,6 +19,15 @@
     </itunes:category>
     <atom:link href="https://gilrodrigues-creator.github.io/updates-anestesia/noticias.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>2026-12-27 — Notícias</title>
+      <description>Kiev sem aquecimento depois da trégua · Greve no handling da Ryanair · Frio para a passagem de ano · City vence em Newcastle · Six Kings Slam arranca hoje</description>
+      <guid isPermaLink="false">news-2026-12-27</guid>
+      <pubDate>Sun, 27 Dec 2026 05:53:44 +0000</pubDate>
+      <enclosure url="https://github.com/gilrodrigues-creator/updates-anestesia/releases/download/news-2026-12-27/noticias-2026-12-27.mp3" length="5612300" type="audio/mpeg" />
+      <itunes:duration>467</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>2026-12-26 — Notícias</title>
       <description>Fim da trégua de Natal e mísseis sobre Kiev · Finlândia aponta míssil russo · Reações à mensagem de Montenegro · Combustíveis sobem segunda · Arranca a jornada do dérbi · Six Kings Slam começa amanhã</description>
       <guid isPermaLink="false">news-2026-12-26</guid>
