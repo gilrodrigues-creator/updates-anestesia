@@ -19,6 +19,19 @@
     </itunes:category>
     <atom:link href="https://gilrodrigues-creator.github.io/updates-anestesia/feed.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>2026-12-29 — Anafilaxia perioperatória: reconhecer, tratar e investigar</title>
+      <description>Anestesia geral · revisão de tema clássico (NAP6, NAP7 e algoritmos atuais)
+
+Resumo do episódio (apresentação): https://drive.google.com/file/d/1WYClWFO5AUL82tW2EwA8fu_bkg2gMkd8/view
+
+Guião e referências: https://docs.google.com/document/d/1IQCI-ktvYtqaBgguFnFOibk1FkrXza4-5WGQMHKUcEA/edit</description>
+      <guid isPermaLink="false">ep-2026-12-29</guid>
+      <pubDate>Tue, 29 Dec 2026 06:32:44 +0000</pubDate>
+      <enclosure url="https://github.com/gilrodrigues-creator/updates-anestesia/releases/download/ep-2026-12-29/updates-anestesia-2026-12-29.mp3" length="12699116" type="audio/mpeg" />
+      <itunes:duration>1058</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>2026-12-28 — Anestesia geral na cesariana: que fármacos usar na indução?</title>
       <description>Obstetrícia · meta-análise nova (European Journal of Anaesthesiology, dezembro de 2026) e revisão umbrella (Anaesthesia, 2026)
 
