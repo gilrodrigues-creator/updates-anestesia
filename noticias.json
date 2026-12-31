@@ -1,5 +1,17 @@
 [
   {
+    "tag": "news-2026-12-31",
+    "titulo": "2026-12-31 — Notícias",
+    "descricao": "Musetti vence Djokovic em Riade · Inflação de 2026 fica nos 3,1% · 28 vagas para anestesiologistas · Guterres deixa a ONU · Trégua de Ano Novo na Ucrânia",
+    "pubDate": "Thu, 31 Dec 2026 06:17:40 +0000",
+    "url": "https://github.com/gilrodrigues-creator/updates-anestesia/releases/download/news-2026-12-31/noticias-2026-12-31.mp3",
+    "bytes": 7780364,
+    "duracao": 648,
+    "caracteres": 8946,
+    "motor": "azure",
+    "mes": "2026-12"
+  },
+  {
     "tag": "news-2026-12-30",
     "titulo": "2026-12-30 — Notícias",
     "descricao": "ONU sem medidas sobre Cuba · Benfica vence o dérbi por 3-1 · Feijóo indigitado em Espanha · Djokovic e Musetti na final de Riade",

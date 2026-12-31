@@ -19,6 +19,19 @@
     </itunes:category>
     <atom:link href="https://gilrodrigues-creator.github.io/updates-anestesia/feed.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>2026-12-31 — Hipotermia perioperatória: de Kurz ao PROTECT, quanto calor é preciso?</title>
+      <description>Anestesia geral · Revisão de tema clássico
+
+Resumo do episódio (apresentação): https://drive.google.com/file/d/1ULAeNoI4phJovf3qOAe5KFPCTVCoKF1U/view
+
+Guião e referências: https://docs.google.com/document/d/18XMrU3kQsSpzM88NWqL4DdjfQdDxsBX_q4LbTlj2l3A/edit</description>
+      <guid isPermaLink="false">ep-2026-12-31</guid>
+      <pubDate>Thu, 31 Dec 2026 06:17:26 +0000</pubDate>
+      <enclosure url="https://github.com/gilrodrigues-creator/updates-anestesia/releases/download/ep-2026-12-31/updates-anestesia-2026-12-31.mp3" length="11421260" type="audio/mpeg" />
+      <itunes:duration>951</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>2026-12-30 — Bloqueio do plexo braquial abaixo do ombro: que abordagem escolher? A meta-análise em rede da BJA</title>
       <description>Anestesia locorregional · meta-análise nova
 
