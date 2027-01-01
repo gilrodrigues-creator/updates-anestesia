@@ -19,6 +19,19 @@
     </itunes:category>
     <atom:link href="https://gilrodrigues-creator.github.io/updates-anestesia/feed.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>2027-01-01 — Ácido tranexâmico na cirurgia major não cardíaca: do POISE-3 ao TRACTION</title>
+      <description>Hemorragia e transfusão · estudo importante (TRACTION, NEJM 2026) + revisão
+
+Resumo do episódio (apresentação): https://drive.google.com/file/d/1iGHiUm2WD16ImyYLY5YNEas_gYwtE9aM/view
+
+Guião e referências: https://docs.google.com/document/d/1xmA41-z4MpkLfuZEHAmlGDRMS2OrDbS5annOHHk9nh0/edit</description>
+      <guid isPermaLink="false">ep-2027-01-01</guid>
+      <pubDate>Fri, 01 Jan 2027 05:36:57 +0000</pubDate>
+      <enclosure url="https://github.com/gilrodrigues-creator/updates-anestesia/releases/download/ep-2027-01-01/updates-anestesia-2027-01-01.mp3" length="11073644" type="audio/mpeg" />
+      <itunes:duration>922</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>2026-12-31 — Hipotermia perioperatória: de Kurz ao PROTECT, quanto calor é preciso?</title>
       <description>Anestesia geral · Revisão de tema clássico
 
