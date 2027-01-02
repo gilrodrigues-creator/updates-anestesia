@@ -19,6 +19,15 @@
     </itunes:category>
     <atom:link href="https://gilrodrigues-creator.github.io/updates-anestesia/noticias.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>2027-01-02 — Notícias</title>
+      <description>Morreu António Damásio · Cuba admite diálogo com Washington · Sporting recebe o Santa Clara · Borges e Faria arrancam em Brisbane</description>
+      <guid isPermaLink="false">news-2027-01-02</guid>
+      <pubDate>Sat, 02 Jan 2027 06:05:18 +0000</pubDate>
+      <enclosure url="https://github.com/gilrodrigues-creator/updates-anestesia/releases/download/news-2027-01-02/noticias-2027-01-02.mp3" length="5616908" type="audio/mpeg" />
+      <itunes:duration>467</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>2027-01-01 — Notícias</title>
       <description>Salário mínimo sobe para 970 € · ISP sobe um dia para criar teto · Calma tensa em Cuba · United Cup abre a época do ténis</description>
       <guid isPermaLink="false">news-2027-01-01</guid>

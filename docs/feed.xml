@@ -19,6 +19,19 @@
     </itunes:category>
     <atom:link href="https://gilrodrigues-creator.github.io/updates-anestesia/feed.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>2027-01-02 — Eventos respiratórios perioperatórios na criança: identificar o risco e prevenir o laringospasmo</title>
+      <description>Pediatria · revisão de tema clássico
+
+Resumo do episódio (apresentação): https://drive.google.com/file/d/1BTn56So6iGeTm-z2DBt0LL_OgWkyb-F9/view
+
+Guião e referências: https://docs.google.com/document/d/1M0_gPdsMZNXWv74QSxh0LhrQOFW1VKE1-Yc5QZXxsFk/edit</description>
+      <guid isPermaLink="false">ep-2027-01-02</guid>
+      <pubDate>Sat, 02 Jan 2027 06:04:42 +0000</pubDate>
+      <enclosure url="https://github.com/gilrodrigues-creator/updates-anestesia/releases/download/ep-2027-01-02/updates-anestesia-2027-01-02.mp3" length="8176652" type="audio/mpeg" />
+      <itunes:duration>681</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>2027-01-01 — Ácido tranexâmico na cirurgia major não cardíaca: do POISE-3 ao TRACTION</title>
       <description>Hemorragia e transfusão · estudo importante (TRACTION, NEJM 2026) + revisão
 
